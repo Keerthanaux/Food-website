@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tasty Bite</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+     
+    }
+    .nav-underline a {
+      text-decoration: none;
+      position: relative;
+      color: #212529 !important;
+      transition: color 0.3s;
+    }
+    .nav-underline a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -3px;
+      left: 0;
+      background-color: #ffc107;
+      transition: width 0.3s;
+    }
+    .nav-underline a:hover::after {
+      width: 100%;
+    }
+  
+.img-hover-zoom {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .img-hover-zoom:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+     footer a {
+      color: #f8f9fa;
+      transition: 0.3s ease;
+    }
+    footer a:hover {
+      color: #ffc107;
+      text-decoration: none;
+    }
+  .link-hover:hover {
+  color: #ffc107 !important; /* Highlight yellow */
+  cursor: pointer;
+}
+
+
+  </style>
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-light shadow-sm sticky-top" style="background: linear-gradient(to right, #2c3e50, #3498db)" >
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning fs-3 fst-italic text-uppercase" href="#">TastyBite</a>
+     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-underline text-uppercase fw-bold fs-6">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blogs">Blogs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--  Hero Section -->
+<section id="home" class="vh-100 text-white d-flex align-items-center" style="background: linear-gradient(to right, #2c3e50, #3498db);">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Text Content -->
+      <div class="col-md-6">
+        <h1 class="display-5 fw-bolder">
+          SAVOR TASTE.<br> EMBRACE HEALTH.<br>
+          <span class="text-warning">DINE WITH US.</span>
+        </h1>
+       <p class="fs-6 fw-light text-muted" style="font-family: 'Poppins', sans-serif;">
+          Experience the perfect blend of taste and nutrition with our carefully crafted dishes made from the freshest ingredients that will make your mouth water.
+        </p>
+        <div class="mt-4">
+          <a href="#" class="btn btn-warning text-dark fw-bold me-3 px-4 py-2 rounded-pill">Order Now</a>
+          <a href="#" class="btn btn-outline-light px-4 py-2 rounded-pill">View Menu</a>
+        </div>
+      </div>
+<!-- Right Image -->
+      <div class="col-md-6 text-center">
+        <img src="images/n3.jpg" class="img-fluid rounded-4 img-hover-zoom" style="max-width: 450px;" alt="Healthy Dish">
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-dark text-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4">
+          <img src="images/chef1.jpg" alt="Chef" class="img-fluid rounded-4 shadow">
+        </div>
+        <div class="col-md-6">
+          <h2 class="text-warning mb-3">ABOUT US</h2>
+          <p>We serve each dish with love, passion, and carefully chosen ingredients. From fresh produce to expert culinary craft, our goal is to make every bite memorable.</p>
+          <div class="d-flex gap-4 mt-4">
+            <div class="d-flex align-items-start gap-2">
+              <div class="bg-warning text-white rounded-circle d-flex justify-content-center align-items-center" style="width: 30px; height: 30px;">✔</div>
+              <div>
+                <strong>Fresh Ingredients</strong><br>
+                <small>Daily sourced produce</small>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-2">
+              <div class="bg-success text-white rounded-circle d-flex justify-content-center align-items-center" style="width: 30px; height: 30px;">★</div>
+              <div>
+                <strong>Expert Chefs</strong><br>
+                <small>Professional cooking</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-5" style="background: linear-gradient(to bottom right, #fff5ec, #ffe6f0);">
+    
+  <div class="container">
+    <h3 class="text-center fw-bold mb-2">OUR SPECIAL MENU</h3>
+    <p class="text-center mb-5 text-muted">Discover our carefully crafted dishes made with love and the freshest ingredients.</p>
+
+    <div class="d-flex flex-wrap justify-content-center gap-4">
+      <!-- Menu Card1 -->
+      <div class="card shadow rounded-4 overflow-hidden" style="width: 300px;">
+        <img src="images/pf1.jpeg" class="w-100" alt="Seared Salmon">
+        <div class="p-3 d-flex flex-column justify-content-between">
+          <h6 class="fw-bold mb-1">SEARED SALMON</h6>
+          <p class="text-muted small mb-2">Fresh Atlantic salmon grilled to perfection with herbs and lemon</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold">$24.99</span>
+            <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#9c0254; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#ff0188'" onmouseout="this.style.backgroundColor='#9c0254'">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+    <!-- Menu Card 2 -->
+      <div class="card shadow rounded-4 overflow-hidden" style="width: 300px;">
+        <img src="images/pf2.jpeg" class="w-100" alt="South Indian Thali">
+        <div class="p-3 d-flex flex-column justify-content-between">
+          <h6 class="fw-bold mb-1">SOUTH INDIAN THALI</h6>
+          <p class="text-muted small mb-2">Fresh Atlantic salmon grilled to perfection with herbs and lemon</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold">$24.99</span>
+           <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#9c0254; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#ff0188'" onmouseout="this.style.backgroundColor='#9c0254'">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+<!-- Menu Card 3-->
+      <div class="card shadow rounded-4 overflow-hidden" style="width: 300px;">
+        <img src="images/pf3.jpeg" class="w-100" alt="Vegetable Salad">
+        <div class="p-3 d-flex flex-column justify-content-between">
+          <h6 class="fw-bold mb-1">VEGETABLE SALAD</h6>
+          <p class="text-muted small mb-2">Fresh Atlantic salmon grilled to perfection with herbs and lemon</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold">$24.99</span>
+           <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#9c0254; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#ff0188'" onmouseout="this.style.backgroundColor='#9c0254'">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+<!-- Menu Card 4-->
+      <div class="card shadow rounded-4 overflow-hidden" style="width: 300px;">
+        <img src="images/pf65.jpeg" class="w-100" alt="Green Salad">
+        <div class="p-3 d-flex flex-column justify-content-between">
+          <h6 class="fw-bold mb-1">GREEN SALAD</h6>
+          <p class="text-muted small mb-2">Fresh Atlantic salmon grilled to perfection with herbs and lemon</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold">$24.99</span>
+           <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#9c0254; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#ff0188'" onmouseout="this.style.backgroundColor='#9c0254'">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+<!-- Menu Card 5-->
+      <div class="card shadow rounded-4 overflow-hidden" style="width: 300px;">
+        <img src="images/pf78.jpeg" class="w-100" alt="Spiced Rice">
+        <div class="p-3 d-flex flex-column justify-content-between">
+          <h6 class="fw-bold mb-1">VEGETABLE SPICED RICE</h6>
+          <p class="text-muted small mb-2">Fresh Atlantic salmon grilled to perfection with herbs and lemon</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold">$24.99</span>
+           <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#9c0254; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#ff0188'" onmouseout="this.style.backgroundColor='#9c0254'">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+<!-- Menu Card 6-->
+      <div class="card shadow rounded-4 overflow-hidden" style="width: 300px;">
+        <img src="images/pf23.jpeg" class="w-100" alt="Palak Paneer">
+        <div class="p-3 d-flex flex-column justify-content-between">
+          <h6 class="fw-bold mb-1">PALAK PANEER</h6>
+          <p class="text-muted small mb-2">Fresh Atlantic salmon grilled to perfection with herbs and lemon</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold">$24.99</span>
+            <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#9c0254; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#ff0188'" onmouseout="this.style.backgroundColor='#9c0254'">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+</div>
+  </div>
+</section>
+  <!-- Blogs Section -->
+  <section id="blogs" class="py-5"style="background: linear-gradient(to right, #2c3e50, #4ca1af); color: white;">
+    <div class="container text-center">
+    <h3 class="fw-bold mb-2">FOOD STORIES & TIPS</h3>
+    <p class="text-muted mb-5">
+      Discover our latest insights on healthy eating, creative cooking, and the freshest food trends.
+    </p>
+<div class="row g-4 justify-content-center">
+<!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card shadow border-0 rounded-4 h-100">
+          <img src="images/fh12.jpg" class="card-img-top rounded-top-4" alt="Healthy Cooking Tips">
+          <div class="card-body text-start">
+            <h5 class="card-title fw-bold">10 Healthy Cooking Tips</h5>
+            <p class="card-text">Explore smarter ways to prepare your meals—reduce calories, retain flavor, and boost nutrition.</p>
+            <div class="d-flex justify-content-between align-items-center mt-4">
+              <small class="text-muted">Dec 10, 2024</small>
+            <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#fdc200; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#b4c103'" onmouseout="this.style.backgroundColor='#fdc200'">READ MORE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+<!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card shadow border-0 rounded-4 h-100">
+          <img src="images/fh2.jfif" class="card-img-top rounded-top-4" alt="Seasonal Ingredient Guide">
+          <div class="card-body text-start">
+            <h5 class="card-title fw-bold">Seasonal Ingredient Guide</h5>
+            <p class="card-text">Learn which ingredients are in season and how to use them to make fresh, flavorful dishes.</p>
+            <div class="d-flex justify-content-between align-items-center mt-4">
+              <small class="text-muted">Dec 10, 2024</small>
+            <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#fdc200; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#b4c103'" onmouseout="this.style.backgroundColor='#fdc200'">READ MORE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+<!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card shadow border-0 rounded-4 h-100">
+          <img src="images/bg1.jfif" class="card-img-top rounded-top-4" alt="2025 Food Trends">
+          <div class="card-body text-start">
+            <h5 class="card-title fw-bold">2025 Food Trends</h5>
+            <p class="card-text">Discover what's trending this year in dining, health, and restaurant innovations worldwide.</p>
+            <div class="d-flex justify-content-between align-items-center mt-4">
+              <small class="text-muted">Dec 10, 2024</small>
+            <button class="btn btn-sm text-white rounded-pill px-3" style="background-color:#fdc200; transition: background 0.3s;" onmouseover="this.style.backgroundColor='#b4c103'" onmouseout="this.style.backgroundColor='#fdc200'">READ MORE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+  <section id="contact" class="bg-dark text-light pt-5 pb-4" style="background: linear-gradient(135deg, #dc3545, #6f42c1);">
+    <div class="container">
+    <div class="row gy-4 justify-content-between">
+<!-- About -->
+      <div class="col-md-4 text-center text-md-start">
+        <h5 class="fw-bold text-uppercase mb-3">TASTY BITE</h5>
+        <p class="fst-italic">"Crafted with Passion, Served with Love – <br>Where Every Bite Tells a Story."</p>
+        <div class="d-flex justify-content-center justify-content-md-start gap-3 mt-3">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+<!-- Quick Links -->
+<div class="col-md-3 text-center text-md-start">
+  <h5 class="fw-bold text-uppercase mb-3">Quick Links</h5>
+  <ul class="list-unstyled">
+    <li class="mb-2"><a href="#" class="text-light text-decoration-none link-hover">Home</a></li>
+    <li class="mb-2"><a href="#" class="text-light text-decoration-none link-hover">Menu</a></li>
+    <li class="mb-2"><a href="#" class="text-light text-decoration-none link-hover">Blogs</a></li>
+    <li class="mb-2"><a href="#" class="text-light text-decoration-none link-hover">Contact</a></li>
+  </ul>
+</div>
+ <!-- Contact -->
+      <div class="col-md-4 text-center text-md-start">
+        <h5 class="fw-bold text-uppercase mb-3">Contact Us</h5>
+        <p class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i>123 Food Street, Flavor Town</p>
+        <p class="mb-2"><i class="bi bi-telephone-fill me-2"></i>+91 98765 43210</p>
+        <p class="mb-3"><i class="bi bi-envelope-fill me-2"></i>hello@tastybite.com</p>
+
+        <div class="d-flex justify-content-center justify-content-md-start gap-2 mt-3">
+          <button class="btn btn-warning text-dark fw-bold px-4 py-2 rounded-pill">Order Now</button>
+          <button class="btn btn-outline-light px-4 py-2 rounded-pill">Book Table</button>
+        </div>
+      </div>
+
+    </div>
+<!-- Bottom strip -->
+    <div class="text-center mt-5 pt-4 border-top border-secondary">
+      <small class="text-light d-block mb-2">© 2025 Tasty Bite. All rights reserved.</small>
+      <div>
+        <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+        <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
